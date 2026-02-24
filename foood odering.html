@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A1 FOOD</title>
+
+<style>
+
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+}
+
+/* Navbar */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:#111;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  color:white;
+  font-size:1.5rem;
+  font-weight:bold;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#ff4b2b;
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:80px 20px;
+  color:white;
+}
+
+.hero h1{
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+.hero p{
+  margin-bottom:25px;
+}
+
+.hero button{
+  padding:12px 30px;
+  border:none;
+  background:#ff4b2b;
+  color:white;
+  border-radius:30px;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.hero button:hover{
+  transform:scale(1.1) rotateX(15deg);
+  background:#ff416c;
+}
+
+/* Menu Section */
+.menu{
+  padding:50px 20px;
+  text-align:center;
+}
+
+.menu h2{
+  margin-bottom:40px;
+  color:white;
+}
+
+.container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+/* 3D Card */
+.card{
+  background:white;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.3);
+  overflow:hidden;
+  transition:1s;
+  transform-style:preserve-3d;
+}
+
+.card:hover{
+  transform:rotateY(12deg) rotateX(10deg);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+.card-content h3{
+  margin-bottom:10px;
+}
+
+.price{
+  color:#ff4b2b;
+  font-weight:bold;
+  margin:10px 0;
+}
+
+.card button{
+  padding:10px 20px;
+  border:none;
+  background:#ff4b2b;
+  color:white;
+  border-radius:25px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.card button:hover{
+  transform:scale(1.1);
+  background:#ff416c;
+}
+
+/* Footer */
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:50px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .hero h1{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <div class="logo">Foodie 3D</div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Delicious Food Delivered To You</h1>
+  <p>Fresh • Tasty • Fast Delivery</p>
+  <button onclick="document.getElementById('menu').scrollIntoView()">Order Now</button>
+</section>
+
+<!-- Menu -->
+<section class="menu" id="menu">
+  <h2>Our Popular Dishes</h2>
+
+  <div class="container">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+      <div class="card-content">
+        <h3>Cheese Burger</h3>
+        <p class="price">₹199</p>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+      <div class="card-content">
+        <h3>Italian Pizza</h3>
+        <p class="price">₹299</p>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+      <div class="card-content">
+        <h3>Crispy Fries</h3>
+        <p class="price">₹149</p>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+      <div class="card-content">
+        <h3>Pasta</h3>
+        <p class="price">₹249</p>
+        <button>Order</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Foodie 3D | All Rights Reserved
+</footer>
+
+</body>
+</html>
